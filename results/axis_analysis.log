@@ -1,0 +1,7 @@
+   source activity  median_mean_x_g  median_mean_y_g  median_mean_z_g
+UCI train  walking         1.000657        -0.190945        -0.041446
+UCI train  sitting         0.990381         0.110396         0.189872
+UCI train   laying         0.080609         0.730009         0.660652
+  Phyphox  walking         0.114046        -1.048390         0.073415
+  Phyphox  sitting        -0.427041        -0.104802         0.854083
+  Phyphox   laying        -0.123962         0.005499         0.968638

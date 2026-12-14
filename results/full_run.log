@@ -1,0 +1,3 @@
+Full diagnostic + official public benchmark run: exit code 0.
+Command: python har.py --diagnostics --public "data/public/UCI HAR Dataset" --epochs 15
+See benchmark_validation.log and all metrics files for evidence.

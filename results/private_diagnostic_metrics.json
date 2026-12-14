@@ -1,0 +1,122 @@
+{
+  "Random Forest": {
+    "accuracy": 0.857487922705314,
+    "macro_f1_present_classes": 0.8537165754949602,
+    "n_windows": 828,
+    "report": {
+      "walking": {
+        "precision": 0.9963768115942029,
+        "recall": 0.9963768115942029,
+        "f1-score": 0.9963768115942029,
+        "support": 276.0
+      },
+      "sitting": {
+        "precision": 0.7178082191780822,
+        "recall": 0.9492753623188406,
+        "f1-score": 0.8174726989079563,
+        "support": 276.0
+      },
+      "laying": {
+        "precision": 0.9251336898395722,
+        "recall": 0.6268115942028986,
+        "f1-score": 0.7473002159827213,
+        "support": 276.0
+      },
+      "accuracy": 0.857487922705314,
+      "macro avg": {
+        "precision": 0.8797729068706192,
+        "recall": 0.8574879227053139,
+        "f1-score": 0.8537165754949602,
+        "support": 828.0
+      },
+      "weighted avg": {
+        "precision": 0.8797729068706192,
+        "recall": 0.857487922705314,
+        "f1-score": 0.8537165754949603,
+        "support": 828.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        275,
+        0,
+        1
+      ],
+      [
+        1,
+        262,
+        13
+      ],
+      [
+        0,
+        103,
+        173
+      ]
+    ],
+    "labels": [
+      "walking",
+      "sitting",
+      "laying"
+    ]
+  },
+  "1D CNN": {
+    "accuracy": 0.7632850241545893,
+    "macro_f1_present_classes": 0.766296838680215,
+    "n_windows": 828,
+    "report": {
+      "walking": {
+        "precision": 0.6714285714285714,
+        "recall": 0.6811594202898551,
+        "f1-score": 0.6762589928057554,
+        "support": 276.0
+      },
+      "sitting": {
+        "precision": 1.0,
+        "recall": 0.9420289855072463,
+        "f1-score": 0.9701492537313433,
+        "support": 276.0
+      },
+      "laying": {
+        "precision": 0.6388888888888888,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6524822695035462,
+        "support": 276.0
+      },
+      "accuracy": 0.7632850241545893,
+      "macro avg": {
+        "precision": 0.7701058201058201,
+        "recall": 0.7632850241545893,
+        "f1-score": 0.766296838680215,
+        "support": 828.0
+      },
+      "weighted avg": {
+        "precision": 0.77010582010582,
+        "recall": 0.7632850241545893,
+        "f1-score": 0.7662968386802149,
+        "support": 828.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        188,
+        0,
+        88
+      ],
+      [
+        0,
+        260,
+        16
+      ],
+      [
+        92,
+        0,
+        184
+      ]
+    ],
+    "labels": [
+      "walking",
+      "sitting",
+      "laying"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+PASS: public_test / Random Forest: 2947 windows, 87.41% accuracy, matrix and macro F1 reproduce from saved model
+PASS: public_test / 1D CNN: 2947 windows, 91.99% accuracy, matrix and macro F1 reproduce from saved model
+PASS: private_external_test / Random Forest: 828 windows, 22.34% accuracy, matrix and macro F1 reproduce from saved model
+PASS: private_external_test / 1D CNN: 828 windows, 22.22% accuracy, matrix and macro F1 reproduce from saved model
+PASS: official sizes, disjoint subjects, label coverage, training-only normalization and saved-model prediction verification.

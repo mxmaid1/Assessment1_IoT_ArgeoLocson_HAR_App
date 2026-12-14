@@ -1,0 +1,7 @@
+experiment,model,windows,correct,accuracy,macro_f1_present_classes
+UCI official test,Random Forest,2947,2576,0.8741092636579573,0.8712161937501438
+UCI official test,1D CNN,2947,2711,0.9199185612487275,0.9199654846927993
+Phyphox independent test,Random Forest,828,185,0.22342995169082125,0.16929150557105335
+Phyphox independent test,1D CNN,828,184,0.2222222222222222,0.14638027048528243
+Phyphox trial diagnostic,Random Forest,828,710,0.857487922705314,0.8537165754949602
+Phyphox trial diagnostic,1D CNN,828,632,0.7632850241545893,0.766296838680215

@@ -1,0 +1,1 @@
+The supplied original UCI HAR Dataset v1.0 is extracted in UCI HAR Dataset/. Non-data Apple metadata was removed. The original dataset README and its attribution/license information are preserved. Source: https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones ; DOI: https://doi.org/10.24432/C54S4K .
